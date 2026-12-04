@@ -15,7 +15,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Daftar Dokter"
+            android:text="@string/daftar_dokter"
             android:textColor="#172B4D"
             android:textSize="23sp"
             android:textStyle="bold"
@@ -25,7 +25,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pilih dokter untuk memulai konsultasi"
+            android:text="@string/pilih_dokter_untuk_memulai_konsultasi"
             android:textColor="#64748B"
             android:textSize="13sp"
             android:gravity="center"
@@ -54,7 +54,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_doctor_avatar"
                     android:gravity="center"
-                    android:text="MP"
+                    android:text="@string/mp"
                     android:textColor="#2260FF"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -62,7 +62,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="dr. Maya Pratiwi, Sp.PD"
+                    android:text="@string/dr_maya_pratiwi_sp_pd"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -72,7 +72,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Penyakit Dalam"
+                    android:text="@string/penyakit_dalam"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -81,7 +81,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="★ 4.8"
+                    android:text="@string/t_4_8"
                     android:textColor="#D99B19"
                     android:textSize="13sp"
                     android:textStyle="bold"
@@ -93,7 +93,7 @@
                     android:layout_height="42dp"
                     android:layout_marginTop="12dp"
                     android:backgroundTint="#2260FF"
-                    android:text="Konsultasi"
+                    android:text="@string/konsultasi"
                     android:textColor="#FFFFFF"
                     android:textAllCaps="false"
                     android:textSize="12sp" />
@@ -116,7 +116,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_doctor_avatar"
                     android:gravity="center"
-                    android:text="H"
+                    android:text="@string/h"
                     android:textColor="#2260FF"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -124,7 +124,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="dr. Hendro, Sp.D.V.E"
+                    android:text="@string/dr_hendro_sp_d_v_e"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -134,7 +134,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Kulit dan Kelamin"
+                    android:text="@string/kulit_dan_kelamin"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -143,7 +143,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="★ 4.9"
+                    android:text="@string/t_4_9"
                     android:textColor="#D99B19"
                     android:textSize="13sp"
                     android:textStyle="bold"
@@ -155,7 +155,7 @@
                     android:layout_height="42dp"
                     android:layout_marginTop="12dp"
                     android:backgroundTint="#2260FF"
-                    android:text="Konsultasi"
+                    android:text="@string/konsultasi"
                     android:textColor="#FFFFFF"
                     android:textAllCaps="false"
                     android:textSize="12sp" />
@@ -185,7 +185,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_doctor_avatar"
                     android:gravity="center"
-                    android:text="DH"
+                    android:text="@string/dh"
                     android:textColor="#2260FF"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -193,7 +193,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="dr. Dani Hartono, Sp.OG"
+                    android:text="@string/dr_dani_hartono_sp_og"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -203,7 +203,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Kandungan"
+                    android:text="@string/kandungan"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -212,7 +212,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="★ 4.8"
+                    android:text="@string/t_4_8"
                     android:textColor="#D99B19"
                     android:textSize="13sp"
                     android:textStyle="bold"
@@ -224,7 +224,7 @@
                     android:layout_height="42dp"
                     android:layout_marginTop="12dp"
                     android:backgroundTint="#2260FF"
-                    android:text="Konsultasi"
+                    android:text="@string/konsultasi"
                     android:textColor="#FFFFFF"
                     android:textAllCaps="false"
                     android:textSize="12sp" />
@@ -247,7 +247,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_doctor_avatar"
                     android:gravity="center"
-                    android:text="AR"
+                    android:text="@string/ar"
                     android:textColor="#2260FF"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -255,7 +255,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="dr. Aulia Rahman, Sp.A"
+                    android:text="@string/dr_aulia_rahman_sp_a"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -265,7 +265,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Kesehatan Anak"
+                    android:text="@string/kesehatan_anak"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -274,7 +274,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="★ 4.9"
+                    android:text="@string/t_4_9"
                     android:textColor="#D99B19"
                     android:textSize="13sp"
                     android:textStyle="bold"
@@ -286,7 +286,7 @@
                     android:layout_height="42dp"
                     android:layout_marginTop="12dp"
                     android:backgroundTint="#2260FF"
-                    android:text="Konsultasi"
+                    android:text="@string/konsultasi"
                     android:textColor="#FFFFFF"
                     android:textAllCaps="false"
                     android:textSize="12sp" />
@@ -316,7 +316,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_doctor_avatar"
                     android:gravity="center"
-                    android:text="NW"
+                    android:text="@string/nw"
                     android:textColor="#2260FF"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -324,7 +324,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="dr. Nina Wijaya, Sp.N"
+                    android:text="@string/dr_nina_wijaya_sp_n"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -334,7 +334,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Saraf"
+                    android:text="@string/saraf"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -343,7 +343,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="★ 4.8"
+                    android:text="@string/t_4_8"
                     android:textColor="#D99B19"
                     android:textSize="13sp"
                     android:textStyle="bold"
@@ -355,7 +355,7 @@
                     android:layout_height="42dp"
                     android:layout_marginTop="12dp"
                     android:backgroundTint="#2260FF"
-                    android:text="Konsultasi"
+                    android:text="@string/konsultasi"
                     android:textColor="#FFFFFF"
                     android:textAllCaps="false"
                     android:textSize="12sp" />
@@ -378,7 +378,7 @@
                     android:layout_height="58dp"
                     android:background="@drawable/bg_doctor_avatar"
                     android:gravity="center"
-                    android:text="FM"
+                    android:text="@string/fm"
                     android:textColor="#2260FF"
                     android:textSize="20sp"
                     android:textStyle="bold" />
@@ -386,7 +386,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="dr. Fikri Maulana, Sp.JP"
+                    android:text="@string/dr_fikri_maulana_sp_jp"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -396,7 +396,7 @@
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Jantung dan Pembuluh Darah"
+                    android:text="@string/jantung_dan_pembuluh_darah"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -405,7 +405,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="★ 4.7"
+                    android:text="@string/t_4_7"
                     android:textColor="#D99B19"
                     android:textSize="13sp"
                     android:textStyle="bold"
@@ -417,7 +417,7 @@
                     android:layout_height="42dp"
                     android:layout_marginTop="12dp"
                     android:backgroundTint="#2260FF"
-                    android:text="Konsultasi"
+                    android:text="@string/konsultasi"
                     android:textColor="#FFFFFF"
                     android:textAllCaps="false"
                     android:textSize="12sp" />
@@ -428,7 +428,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pilih dokter sesuai kebutuhan konsultasimu"
+            android:text="@string/pilih_dokter_sesuai_kebutuhan_konsultasi"
             android:textColor="#94A3B8"
             android:textSize="12sp"
             android:gravity="center"

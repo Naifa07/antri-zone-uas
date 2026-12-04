@@ -15,7 +15,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Jadwal Dokter"
+            android:text="@string/jadwal_dokter"
             android:textColor="#172B4D"
             android:gravity="center"
             android:textSize="24sp"
@@ -24,7 +24,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Lihat jadwal praktik dan pilih dokter untuk membuat janji"
+            android:text="@string/lihat_jadwal_praktik_dan_pilih_dokter"
             android:textColor="#8290A5"
             android:textSize="13sp"
             android:gravity="center"
@@ -34,7 +34,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pilih Hari"
+            android:text="@string/pilih_hari"
             android:textColor="#172B4D"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -58,7 +58,7 @@
                     android:layout_marginEnd="8dp"
                     android:background="@drawable/bg_schedule_day_selected"
                     android:gravity="center"
-                    android:text="Senin"
+                    android:text="@string/senin"
                     android:textColor="#FFFFFF"
                     android:textSize="13sp"
                     android:textStyle="bold" />
@@ -70,7 +70,7 @@
                     android:layout_marginEnd="8dp"
                     android:background="@drawable/bg_schedule_day_unselected"
                     android:gravity="center"
-                    android:text="Selasa"
+                    android:text="@string/selasa"
                     android:textColor="#52647A"
                     android:textSize="13sp" />
 
@@ -81,7 +81,7 @@
                     android:layout_marginEnd="8dp"
                     android:background="@drawable/bg_schedule_day_unselected"
                     android:gravity="center"
-                    android:text="Rabu"
+                    android:text="@string/rabu"
                     android:textColor="#52647A"
                     android:textSize="13sp" />
 
@@ -92,7 +92,7 @@
                     android:layout_marginEnd="8dp"
                     android:background="@drawable/bg_schedule_day_unselected"
                     android:gravity="center"
-                    android:text="Kamis"
+                    android:text="@string/kamis"
                     android:textColor="#52647A"
                     android:textSize="13sp" />
 
@@ -103,7 +103,7 @@
                     android:layout_marginEnd="8dp"
                     android:background="@drawable/bg_schedule_day_unselected"
                     android:gravity="center"
-                    android:text="Jumat"
+                    android:text="@string/jumat"
                     android:textColor="#52647A"
                     android:textSize="13sp" />
 
@@ -114,7 +114,7 @@
                     android:layout_marginEnd="8dp"
                     android:background="@drawable/bg_schedule_day_unselected"
                     android:gravity="center"
-                    android:text="Sabtu"
+                    android:text="@string/sabtu"
                     android:textColor="#52647A"
                     android:textSize="13sp" />
 
@@ -124,7 +124,7 @@
                     android:layout_height="42dp"
                     android:background="@drawable/bg_schedule_day_unselected"
                     android:gravity="center"
-                    android:text="Minggu"
+                    android:text="@string/minggu"
                     android:textColor="#52647A"
                     android:textSize="13sp" />
 
@@ -135,7 +135,7 @@
             android:id="@+id/tvScheduleTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Jadwal Praktik Hari Senin"
+            android:text="@string/jadwal_praktik_hari_senin"
             android:textColor="#172B4D"
             android:textSize="18sp"
             android:textStyle="bold"
@@ -154,7 +154,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="dr. Maya Pratiwi, Sp.PD"
+                android:text="@string/dr_maya_pratiwi_sp_pd"
                 android:textColor="#172B4D"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -162,7 +162,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Penyakit Dalam"
+                android:text="@string/penyakit_dalam"
                 android:textColor="#8290A5"
                 android:textSize="13sp"
                 android:layout_marginTop="3dp" />
@@ -170,7 +170,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jam Praktik  •  08.00 - 11.00 WIB"
+                android:text="@string/jam_praktik_08_00_11_00"
                 android:textColor="#2260FF"
                 android:textSize="13sp"
                 android:textStyle="bold"
@@ -182,7 +182,7 @@
                 android:layout_height="46dp"
                 android:layout_marginTop="14dp"
                 android:backgroundTint="#2260FF"
-                android:text="Buat Janji"
+                android:text="@string/buat_janji"
                 android:textColor="#FFFFFF"
                 android:textAllCaps="false" />
         </LinearLayout>
@@ -200,7 +200,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="dr. Hendro, Sp.D.V.E"
+                android:text="@string/dr_hendro_sp_d_v_e"
                 android:textColor="#172B4D"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -208,7 +208,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Kulit dan Kelamin"
+                android:text="@string/kulit_dan_kelamin"
                 android:textColor="#8290A5"
                 android:textSize="13sp"
                 android:layout_marginTop="3dp" />
@@ -216,7 +216,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jam Praktik  •  13.00 - 16.00 WIB"
+                android:text="@string/jam_praktik_13_00_16_00"
                 android:textColor="#2260FF"
                 android:textSize="13sp"
                 android:textStyle="bold"
@@ -228,7 +228,7 @@
                 android:layout_height="46dp"
                 android:layout_marginTop="14dp"
                 android:backgroundTint="#2260FF"
-                android:text="Buat Janji"
+                android:text="@string/buat_janji"
                 android:textColor="#FFFFFF"
                 android:textAllCaps="false" />
         </LinearLayout>
@@ -246,7 +246,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="dr. Dani Hartono, Sp.OG"
+                android:text="@string/dr_dani_hartono_sp_og"
                 android:textColor="#172B4D"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -254,7 +254,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Kandungan"
+                android:text="@string/kandungan"
                 android:textColor="#8290A5"
                 android:textSize="13sp"
                 android:layout_marginTop="3dp" />
@@ -262,7 +262,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jam Praktik  •  09.00 - 12.00 WIB"
+                android:text="@string/jam_praktik_09_00_12_00"
                 android:textColor="#2260FF"
                 android:textSize="13sp"
                 android:textStyle="bold"
@@ -274,7 +274,7 @@
                 android:layout_height="46dp"
                 android:layout_marginTop="14dp"
                 android:backgroundTint="#2260FF"
-                android:text="Buat Janji"
+                android:text="@string/buat_janji"
                 android:textColor="#FFFFFF"
                 android:textAllCaps="false" />
         </LinearLayout>
@@ -292,7 +292,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="dr. Aulia Rahman, Sp.A"
+                android:text="@string/dr_aulia_rahman_sp_a"
                 android:textColor="#172B4D"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -300,7 +300,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Kesehatan Anak"
+                android:text="@string/kesehatan_anak"
                 android:textColor="#8290A5"
                 android:textSize="13sp"
                 android:layout_marginTop="3dp" />
@@ -308,7 +308,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jam Praktik  •  10.00 - 13.00 WIB"
+                android:text="@string/jam_praktik_10_00_13_00"
                 android:textColor="#2260FF"
                 android:textSize="13sp"
                 android:textStyle="bold"
@@ -320,7 +320,7 @@
                 android:layout_height="46dp"
                 android:layout_marginTop="14dp"
                 android:backgroundTint="#2260FF"
-                android:text="Buat Janji"
+                android:text="@string/buat_janji"
                 android:textColor="#FFFFFF"
                 android:textAllCaps="false" />
         </LinearLayout>
@@ -338,7 +338,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="dr. Nina Wijaya, Sp.N"
+                android:text="@string/dr_nina_wijaya_sp_n"
                 android:textColor="#172B4D"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -346,7 +346,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Saraf"
+                android:text="@string/saraf"
                 android:textColor="#8290A5"
                 android:textSize="13sp"
                 android:layout_marginTop="3dp" />
@@ -354,7 +354,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jam Praktik  •  14.00 - 17.00 WIB"
+                android:text="@string/jam_praktik_14_00_17_00"
                 android:textColor="#2260FF"
                 android:textSize="13sp"
                 android:textStyle="bold"
@@ -366,7 +366,7 @@
                 android:layout_height="46dp"
                 android:layout_marginTop="14dp"
                 android:backgroundTint="#2260FF"
-                android:text="Buat Janji"
+                android:text="@string/buat_janji"
                 android:textColor="#FFFFFF"
                 android:textAllCaps="false" />
         </LinearLayout>
@@ -384,7 +384,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="dr. Fikri Maulana, Sp.JP"
+                android:text="@string/dr_fikri_maulana_sp_jp"
                 android:textColor="#172B4D"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -392,7 +392,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jantung dan Pembuluh Darah"
+                android:text="@string/jantung_dan_pembuluh_darah"
                 android:textColor="#8290A5"
                 android:textSize="13sp"
                 android:layout_marginTop="3dp" />
@@ -400,7 +400,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Jam Praktik  •  15.00 - 18.00 WIB"
+                android:text="@string/jam_praktik_15_00_18_00"
                 android:textColor="#2260FF"
                 android:textSize="13sp"
                 android:textStyle="bold"
@@ -412,7 +412,7 @@
                 android:layout_height="46dp"
                 android:layout_marginTop="14dp"
                 android:backgroundTint="#2260FF"
-                android:text="Buat Janji"
+                android:text="@string/buat_janji"
                 android:textColor="#FFFFFF"
                 android:textAllCaps="false" />
         </LinearLayout>
@@ -424,7 +424,7 @@
             android:visibility="gone"
             android:gravity="center"
             android:padding="24dp"
-            android:text="Tidak ada jadwal praktik dokter pada hari ini."
+            android:text="@string/tidak_ada_jadwal_praktik_dokter_pada"
             android:textColor="#8290A5"
             android:textSize="14sp"
             android:lineSpacingExtra="5dp" />

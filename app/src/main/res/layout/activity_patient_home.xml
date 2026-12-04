@@ -46,13 +46,13 @@
                 android:layout_width="23dp"
                 android:layout_height="23dp"
                 android:src="@drawable/ic_nav_home"
-                android:contentDescription="Home" />
+                android:contentDescription="@string/home" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Home"
+                android:text="@string/home"
                 android:textSize="11sp"
                 android:textStyle="bold"
                 android:textColor="#2260FF" />
@@ -75,13 +75,13 @@
                 android:layout_width="23dp"
                 android:layout_height="23dp"
                 android:src="@drawable/ic_nav_consultation"
-                android:contentDescription="Konsultasi" />
+                android:contentDescription="@string/konsultasi" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Konsultasi"
+                android:text="@string/konsultasi"
                 android:textSize="11sp"
                 android:textColor="#8291A8" />
 
@@ -103,13 +103,13 @@
                 android:layout_width="23dp"
                 android:layout_height="23dp"
                 android:src="@drawable/ic_nav_calendar"
-                android:contentDescription="Kalender" />
+                android:contentDescription="@string/kalender" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Kalender"
+                android:text="@string/kalender"
                 android:textSize="11sp"
                 android:textColor="#8291A8" />
 
@@ -131,13 +131,13 @@
                 android:layout_width="23dp"
                 android:layout_height="23dp"
                 android:src="@drawable/ic_nav_profile"
-                android:contentDescription="Profil" />
+                android:contentDescription="@string/profil" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Profil"
+                android:text="@string/profil"
                 android:textSize="11sp"
                 android:textColor="#8291A8" />
 

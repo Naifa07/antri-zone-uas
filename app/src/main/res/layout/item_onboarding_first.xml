@@ -84,7 +84,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="@font/pt_serif_italic"
-            android:text="Antri "
+            android:text="@string/antri"
             android:textColor="#000000"
             android:textSize="33sp" />
 
@@ -93,7 +93,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:fontFamily="@font/pt_serif_bold_italic"
-            android:text="Zone"
+            android:text="@string/zone"
             android:textColor="#2260FF"
             android:textSize="33sp" />
 
@@ -102,7 +102,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="10dp"
-            android:text="Antrinya disini,"
+            android:text="@string/antrinya_disini"
             android:textColor="#16A085"
             android:textSize="15sp" />
 
@@ -110,7 +110,7 @@
             android:id="@+id/taglineSecond"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="sehatnya disana."
+            android:text="@string/sehatnya_disana"
             android:textColor="#16A085"
             android:textSize="15sp" />
 

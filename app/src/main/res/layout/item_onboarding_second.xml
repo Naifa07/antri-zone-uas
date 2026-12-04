@@ -75,7 +75,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/pt_serif_italic"
-                android:text="Antri "
+                android:text="@string/antri"
                 android:textColor="#000000"
                 android:textSize="36sp" />
 
@@ -83,7 +83,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/pt_serif_bold_italic"
-                android:text="Zone"
+                android:text="@string/zone"
                 android:textColor="#2260FF"
                 android:textSize="36sp" />
 
@@ -94,7 +94,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="14dp"
             android:gravity="center"
-            android:text="Sehat dimulai\n dari antrian yang tenang"
+            android:text="@string/sehat_dimulai_n_dari_antrian_yang"
             android:textColor="#78869A"
             android:textSize="16sp"
             android:lineSpacingExtra="5dp" />
@@ -116,7 +116,7 @@
             android:layout_width="match_parent"
             android:layout_height="55dp"
             android:backgroundTint="#2260FF"
-            android:text="Masuk"
+            android:text="@string/masuk"
             android:textAllCaps="false"
             android:textColor="#FFFFFF"
             android:textSize="16sp" />
@@ -127,7 +127,7 @@
             android:layout_height="55dp"
             android:layout_marginTop="16dp"
             android:backgroundTint="#CAD6FF"
-            android:text="Daftar Akun"
+            android:text="@string/daftar_akun"
             android:textAllCaps="false"
             android:textColor="#2260FF"
             android:textSize="16sp" />

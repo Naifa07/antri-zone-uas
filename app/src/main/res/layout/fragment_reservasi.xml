@@ -77,7 +77,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Antri Zone"
+                    android:text="@string/antri_zone"
                     android:textColor="#2260FF"
                     android:textSize="17sp"
                     android:textStyle="bold"
@@ -86,7 +86,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Layanan reservasi kesehatan"
+                    android:text="@string/layanan_reservasi_kesehatan_2"
                     android:textColor="#8996AA"
                     android:textSize="11sp" />
 
@@ -98,7 +98,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Buat Janji Temu"
+            android:text="@string/buat_janji_temu"
             android:textColor="#172B4D"
             android:textSize="27sp"
             android:textStyle="bold" />
@@ -106,7 +106,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Atur jadwal konsultasi dengan dokter pilihanmu."
+            android:text="@string/atur_jadwal_konsultasi_dengan_dokter_pil"
             android:textColor="#8491A5"
             android:textSize="13sp"
             android:layout_marginTop="6dp"
@@ -116,7 +116,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Dokter Pilihan"
+            android:text="@string/dokter_pilihan"
             android:textColor="#172B4D"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -148,7 +148,7 @@
                         android:layout_width="48dp"
                         android:layout_height="48dp"
                         android:gravity="center"
-                        android:text="MP"
+                        android:text="@string/mp"
                         android:textColor="#2260FF"
                         android:textSize="15sp"
                         android:textStyle="bold"
@@ -167,7 +167,7 @@
                         android:id="@+id/tvReservationDoctor"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="Belum memilih dokter"
+                        android:text="@string/belum_memilih_dokter"
                         android:textColor="#172B4D"
                         android:textSize="16sp"
                         android:textStyle="bold" />
@@ -176,7 +176,7 @@
                         android:id="@+id/tvReservationSpecialty"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:text="Silakan pilih dokter terlebih dahulu"
+                        android:text="@string/silakan_pilih_dokter_terlebih_dahulu"
                         android:textColor="#8291A5"
                         android:textSize="12sp"
                         android:layout_marginTop="4dp" />
@@ -195,7 +195,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="✓  Dokter pilihan Anda"
+                android:text="@string/dokter_pilihan_anda"
                 android:textColor="#159B78"
                 android:textSize="12sp"
                 android:textStyle="bold" />
@@ -206,7 +206,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Informasi Pasien"
+            android:text="@string/informasi_pasien"
             android:textColor="#172B4D"
             android:textSize="17sp"
             android:textStyle="bold" />
@@ -214,7 +214,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Lengkapi informasi berikut dengan benar."
+            android:text="@string/lengkapi_informasi_berikut_dengan_benar"
             android:textColor="#8996AA"
             android:textSize="12sp"
             android:layout_marginTop="5dp"
@@ -224,7 +224,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Nama Lengkap"
+            android:text="@string/nama_lengkap"
             android:textColor="#52647A"
             android:textSize="13sp"
             android:textStyle="bold"
@@ -235,7 +235,7 @@
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:background="@drawable/bg_reservation_input"
-            android:hint="Masukkan nama lengkap"
+            android:hint="@string/masukkan_nama_lengkap"
             android:paddingHorizontal="15dp"
             android:textColor="#172B4D"
             android:textColorHint="#A0AABD"
@@ -248,7 +248,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Nomor Telepon"
+            android:text="@string/nomor_telepon"
             android:textColor="#52647A"
             android:textSize="13sp"
             android:textStyle="bold"
@@ -259,7 +259,7 @@
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:background="@drawable/bg_reservation_input"
-            android:hint="Masukkan nomor telepon"
+            android:hint="@string/masukkan_nomor_telepon"
             android:paddingHorizontal="15dp"
             android:textColor="#172B4D"
             android:textColorHint="#A0AABD"
@@ -272,7 +272,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Jenis Kelamin"
+            android:text="@string/jenis_kelamin"
             android:textColor="#52647A"
             android:textSize="13sp"
             android:textStyle="bold"
@@ -292,7 +292,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Laki-laki"
+                android:text="@string/laki_laki"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 app:buttonTint="#2260FF" />
@@ -302,7 +302,7 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Perempuan"
+                android:text="@string/perempuan"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 app:buttonTint="#2260FF" />
@@ -313,7 +313,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Jadwal Konsultasi"
+            android:text="@string/jadwal_konsultasi"
             android:textColor="#172B4D"
             android:textSize="17sp"
             android:textStyle="bold" />
@@ -321,7 +321,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Pilih waktu kunjungan yang tersedia."
+            android:text="@string/pilih_waktu_kunjungan_yang_tersedia"
             android:textColor="#8996AA"
             android:textSize="12sp"
             android:layout_marginTop="5dp"
@@ -331,7 +331,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Tanggal Kunjungan"
+            android:text="@string/tanggal_kunjungan"
             android:textColor="#52647A"
             android:textSize="13sp"
             android:textStyle="bold"
@@ -344,7 +344,7 @@
             android:background="@drawable/bg_reservation_input"
             android:gravity="center_vertical"
             android:paddingHorizontal="15dp"
-            android:text="Pilih tanggal konsultasi"
+            android:text="@string/pilih_tanggal_konsultasi"
             android:textColor="#8291A5"
             android:textSize="14sp"
             android:drawableEnd="@drawable/ic_calendar_modern"
@@ -355,7 +355,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Jam Konsultasi"
+            android:text="@string/jam_konsultasi"
             android:textColor="#52647A"
             android:textSize="13sp"
             android:textStyle="bold"
@@ -375,7 +375,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Keluhan atau Keperluan"
+            android:text="@string/keluhan_atau_keperluan"
             android:textColor="#172B4D"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -387,7 +387,7 @@
             android:layout_height="120dp"
             android:background="@drawable/bg_reservation_input"
             android:gravity="top|start"
-            android:hint="Ceritakan keluhan atau keperluan konsultasi..."
+            android:hint="@string/ceritakan_keluhan_atau_keperluan_konsult"
             android:padding="15dp"
             android:textColor="#172B4D"
             android:textColorHint="#A0AABD"
@@ -407,7 +407,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Periksa Kembali Reservasi"
+                android:text="@string/periksa_kembali_reservasi"
                 android:textColor="#172B4D"
                 android:textSize="14sp"
                 android:textStyle="bold" />
@@ -415,7 +415,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Pastikan seluruh data yang kamu masukkan sudah benar sebelum membuat reservasi."
+                android:text="@string/pastikan_seluruh_data_yang_kamu_masukkan"
                 android:textColor="#8291A5"
                 android:textSize="12sp"
                 android:lineSpacingExtra="3dp"
@@ -428,7 +428,7 @@
             android:id="@+id/btnConfirmReservation"
             android:layout_width="match_parent"
             android:layout_height="56dp"
-            android:text="Buat Reservasi"
+            android:text="@string/buat_reservasi"
             android:textColor="#FFFFFF"
             android:textSize="15sp"
             android:textStyle="bold"
@@ -441,7 +441,7 @@
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="Antri Zone  •  Reservasi lebih mudah dan teratur"
+            android:text="@string/antri_zone_reservasi_lebih_mudah_dan"
             android:textColor="#A0AABD"
             android:textSize="11sp"
             android:gravity="center"

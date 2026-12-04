@@ -20,7 +20,7 @@
             android:layout_width="35dp"
             android:layout_height="match_parent"
             android:gravity="center"
-            android:text="‹"
+            android:text="@string/teks"
             android:textSize="38sp"
             android:textColor="#FFFFFF" />
 
@@ -30,7 +30,7 @@
             android:layout_height="wrap_content"
             android:layout_weight="1"
             android:gravity="center"
-            android:text="Konsultasi belum dimulai"
+            android:text="@string/konsultasi_belum_dimulai"
             android:textColor="#FFFFFF"
             android:textSize="14sp"
             android:textStyle="bold" />
@@ -55,7 +55,7 @@
             android:layout_height="48dp"
             android:gravity="center"
             android:background="@drawable/bg_avatar_doctor"
-            android:text="MP"
+            android:text="@string/mp"
             android:textColor="#2260FF"
             android:textSize="16sp"
             android:textStyle="bold" />
@@ -71,7 +71,7 @@
                 android:id="@+id/tvDoctorName"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Nama Dokter"
+                android:text="@string/nama_dokter"
                 android:textColor="#222222"
                 android:textSize="15sp"
                 android:textStyle="bold" />
@@ -81,7 +81,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Dokter Spesialis"
+                android:text="@string/dokter_spesialis"
                 android:textColor="#929292"
                 android:textSize="12sp" />
         </LinearLayout>
@@ -102,7 +102,7 @@
         android:layout_marginTop="10dp"
         android:padding="10dp"
         android:background="#FFF4DB"
-        android:text="Mode demo: balasan belum berasal dari dokter sungguhan."
+        android:text="@string/mode_demo_balasan_belum_berasal_dari"
         android:textColor="#946200"
         android:textSize="12sp" />
 
@@ -116,7 +116,7 @@
         android:layout_marginTop="6dp"
         android:padding="9dp"
         android:background="#FFF0F0"
-        android:text="Untuk kondisi darurat, segera ke IGD terdekat atau hubungi 112."
+        android:text="@string/untuk_kondisi_darurat_segera_ke_igd"
         android:textColor="#B42318"
         android:textSize="11sp" />
 
@@ -156,7 +156,7 @@
             android:background="@drawable/bg_chat_input"
             android:paddingStart="16dp"
             android:paddingEnd="10dp"
-            android:hint="Ketik di sini..."
+            android:hint="@string/ketik_di_sini"
             android:textSize="14sp"
             android:textColor="#333333"
             android:textColorHint="#999999"
@@ -171,7 +171,7 @@
             android:layout_marginStart="6dp"
             android:gravity="center"
             android:background="@drawable/bg_camera_button"
-            android:contentDescription="Kirim foto" />
+            android:contentDescription="@string/kirim_foto" />
 
         <TextView
             android:id="@+id/btnSendMessage"
@@ -180,7 +180,7 @@
             android:layout_marginStart="5dp"
             android:gravity="center"
             android:background="@drawable/bg_send_button"
-            android:contentDescription="Kirim pesan" />
+            android:contentDescription="@string/kirim_pesan" />
     </LinearLayout>
 
 </LinearLayout>

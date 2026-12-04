@@ -24,7 +24,7 @@
                 android:layout_width="42dp"
                 android:layout_height="match_parent"
                 android:gravity="center"
-                android:text="‹"
+                android:text="@string/teks"
                 android:textColor="#2260FF"
                 android:textSize="34sp" />
 
@@ -33,7 +33,7 @@
                 android:layout_height="match_parent"
                 android:layout_centerInParent="true"
                 android:gravity="center"
-                android:text="My Profile"
+                android:text="@string/my_profile"
                 android:textColor="#24436B"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -44,7 +44,7 @@
                 android:layout_height="match_parent"
                 android:layout_alignParentEnd="true"
                 android:gravity="center"
-                android:text="⋮"
+                android:text="@string/teks_3"
                 android:textColor="#24436B"
                 android:textSize="28sp" />
 
@@ -72,7 +72,7 @@
                     android:layout_gravity="center"
                     android:background="@drawable/bg_profile_circle"
                     android:gravity="center"
-                    android:text="N"
+                    android:text="@string/n"
                     android:textColor="#FFFFFF"
                     android:textSize="36sp"
                     android:textStyle="bold" />
@@ -83,7 +83,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="5dp"
-                android:text="Ketuk untuk ganti foto"
+                android:text="@string/ketuk_untuk_ganti_foto"
                 android:textColor="#7B8DA5"
                 android:textSize="11sp" />
 
@@ -92,7 +92,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:text="Informasi Profil Pasien"
+                android:text="@string/informasi_profil_pasien"
                 android:textColor="#24436B"
                 android:textSize="17sp"
                 android:textStyle="bold" />
@@ -106,7 +106,7 @@
                 android:paddingEnd="16dp"
                 android:paddingTop="7dp"
                 android:paddingBottom="7dp"
-                android:text="●  Patient Account"
+                android:text="@string/patient_account"
                 android:textColor="#2260FF"
                 android:textSize="11sp"
                 android:textStyle="bold" />
@@ -119,7 +119,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="26dp"
             android:layout_marginBottom="12dp"
-            android:text="Personal Information"
+            android:text="@string/personal_information"
             android:textColor="#24436B"
             android:textSize="16sp"
             android:textStyle="bold" />
@@ -136,7 +136,7 @@
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Full Name"
+                android:text="@string/full_name"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -147,7 +147,7 @@
                 android:layout_height="48dp"
                 android:layout_marginTop="7dp"
                 android:background="@drawable/bg_login_input"
-                android:hint="Masukkan nama lengkap"
+                android:hint="@string/masukkan_nama_lengkap"
                 android:paddingStart="14dp"
                 android:paddingEnd="14dp"
                 android:singleLine="true"
@@ -169,7 +169,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="19dp"
-                android:text="Phone Number"
+                android:text="@string/phone_number"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -180,7 +180,7 @@
                 android:layout_height="48dp"
                 android:layout_marginTop="7dp"
                 android:background="@drawable/bg_login_input"
-                android:hint="Contoh: 081234567890"
+                android:hint="@string/contoh_081234567890"
                 android:inputType="phone"
                 android:paddingStart="14dp"
                 android:paddingEnd="14dp"
@@ -203,7 +203,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="19dp"
-                android:text="Email"
+                android:text="@string/email"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -228,7 +228,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="5dp"
-                android:text="Email dipakai untuk login dan tidak dapat diubah"
+                android:text="@string/email_dipakai_untuk_login_dan_tidak"
                 android:textColor="#8795A8"
                 android:textSize="11sp" />
 
@@ -237,7 +237,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="19dp"
-                android:text="Date Of Birth"
+                android:text="@string/date_of_birth"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -248,7 +248,7 @@
                 android:layout_height="48dp"
                 android:layout_marginTop="7dp"
                 android:background="@drawable/bg_login_input"
-                android:hint="DD / MM / YYYY"
+                android:hint="@string/dd_mm_yyyy"
                 android:focusable="false"
                 android:clickable="true"
                 android:inputType="none"
@@ -264,7 +264,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="19dp"
-                android:text="Gender"
+                android:text="@string/gender"
                 android:textColor="#52647A"
                 android:textSize="13sp"
                 android:textStyle="bold" />
@@ -275,7 +275,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Belum diisi"
+                android:text="@string/belum_diisi"
                 android:textColor="#26364D"
                 android:textSize="14sp"
                 android:visibility="visible" />
@@ -294,7 +294,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:buttonTint="#2260FF"
-                    android:text="Laki-laki"
+                    android:text="@string/laki_laki"
                     android:textColor="#26364D"
                     android:textSize="13sp" />
 
@@ -304,7 +304,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="22dp"
                     android:buttonTint="#2260FF"
-                    android:text="Perempuan"
+                    android:text="@string/perempuan"
                     android:textColor="#26364D"
                     android:textSize="13sp" />
 
@@ -328,7 +328,7 @@
                 android:layout_height="52dp"
                 android:layout_weight="1"
                 android:backgroundTint="#2260FF"
-                android:text="Update Profile"
+                android:text="@string/update_profile"
                 android:textAllCaps="false"
                 android:textColor="#FFFFFF"
                 android:textSize="14sp"
@@ -341,7 +341,7 @@
                 android:layout_marginStart="10dp"
                 android:layout_weight="1"
                 android:backgroundTint="#E5EEFF"
-                android:text="Batal"
+                android:text="@string/batal"
                 android:textAllCaps="false"
                 android:textColor="#2260FF"
                 android:textSize="14sp"
@@ -365,7 +365,7 @@
             android:layout_height="52dp"
             android:layout_marginTop="14dp"
             android:backgroundTint="#E5EEFF"
-            android:text="Logout"
+            android:text="@string/logout"
             android:textAllCaps="false"
             android:textColor="#2260FF"
             android:textSize="15sp"

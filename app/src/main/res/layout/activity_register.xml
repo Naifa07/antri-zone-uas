@@ -71,7 +71,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/pt_serif_italic"
-                android:text="Antri "
+                android:text="@string/antri"
                 android:textColor="#000000"
                 android:textSize="24sp" />
 
@@ -79,7 +79,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/pt_serif_bold_italic"
-                android:text="Zone"
+                android:text="@string/zone"
                 android:textColor="#2260FF"
                 android:textSize="24sp" />
 
@@ -90,7 +90,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="4dp"
-            android:text="Buat akun untuk menikmati layanan Antri Zone"
+            android:text="@string/buat_akun_untuk_menikmati_layanan_antri"
             android:textColor="#78869A"
             android:textSize="13sp"
             android:gravity="center" />
@@ -101,7 +101,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="24dp"
             android:layout_marginStart="4dp"
-            android:text="Nama Lengkap"
+            android:text="@string/nama_lengkap"
             android:textColor="#26364D"
             android:textSize="14sp"
             android:textStyle="bold" />
@@ -111,7 +111,7 @@
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:layout_marginTop="7dp"
-            android:hint="Masukkan nama lengkap"
+            android:hint="@string/masukkan_nama_lengkap"
             android:inputType="textPersonName"
             android:textSize="14sp"
             android:paddingStart="16dp"
@@ -127,7 +127,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="15dp"
             android:layout_marginStart="4dp"
-            android:text="Email"
+            android:text="@string/email"
             android:textColor="#26364D"
             android:textSize="14sp"
             android:textStyle="bold" />
@@ -137,7 +137,7 @@
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:layout_marginTop="7dp"
-            android:hint="Masukkan email"
+            android:hint="@string/masukkan_email"
             android:inputType="textEmailAddress"
             android:textSize="14sp"
             android:paddingStart="16dp"
@@ -153,7 +153,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="15dp"
             android:layout_marginStart="4dp"
-            android:text="Nomor HP"
+            android:text="@string/nomor_hp"
             android:textColor="#26364D"
             android:textSize="14sp"
             android:textStyle="bold" />
@@ -163,7 +163,7 @@
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:layout_marginTop="7dp"
-            android:hint="Masukkan nomor HP"
+            android:hint="@string/masukkan_nomor_hp"
             android:inputType="phone"
             android:textSize="14sp"
             android:paddingStart="16dp"
@@ -179,7 +179,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="15dp"
             android:layout_marginStart="4dp"
-            android:text="Password"
+            android:text="@string/password"
             android:textColor="#26364D"
             android:textSize="14sp"
             android:textStyle="bold" />
@@ -195,7 +195,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_toStartOf="@id/btnTogglePassword"
-                android:hint="Masukkan password"
+                android:hint="@string/masukkan_password"
                 android:inputType="textPassword"
                 android:textSize="14sp"
                 android:paddingStart="16dp"
@@ -214,7 +214,7 @@
                 android:src="@drawable/ic_visibility_off"
                 android:scaleType="centerInside"
                 android:padding="8dp"
-                android:contentDescription="Tampilkan password"
+                android:contentDescription="@string/tampilkan_password"
                 android:clickable="true"
                 android:focusable="true" />
 
@@ -226,7 +226,7 @@
             android:layout_width="match_parent"
             android:layout_height="54dp"
             android:layout_marginTop="22dp"
-            android:text="Daftar"
+            android:text="@string/daftar"
             android:textAllCaps="false"
             android:textSize="16sp"
             android:textStyle="bold"
@@ -241,7 +241,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
             android:padding="5dp"
-            android:text="Sudah punya akun? Masuk"
+            android:text="@string/sudah_punya_akun_masuk"
             android:textColor="#2260FF"
             android:textSize="14sp"
             android:textStyle="bold" />
