@@ -1,0 +1,48 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Bentuk dokumen -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,7 L28,7 L36,15 L36,34 C36,36 34,38 32,38 L12,38 C10,38 8,36 8,34 L8,11 C8,9 10,7 12,7 Z" />
+
+    <!-- Lipatan dokumen -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M28,7 L28,15 L36,15" />
+
+    <!-- Garis isi dokumen -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M14,19 L26,19 M14,25 L25,25" />
+
+    <!-- Lingkaran jam -->
+    <path
+        android:fillColor="#EAF2FF"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:pathData="M34,27 A8,8 0,1 1,34 43 A8,8 0,1 1,34 27 Z" />
+
+    <!-- Jarum jam -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M34,31 L34,35 L37,37" />
+
+</vector>

@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jadwal Dokter"
+            android:textColor="#172B4D"
+            android:gravity="center"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lihat jadwal praktik dan pilih dokter untuk membuat janji"
+            android:textColor="#8290A5"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pilih Hari"
+            android:textColor="#172B4D"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="12dp" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:layout_marginBottom="24dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/dayMonday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_schedule_day_selected"
+                    android:gravity="center"
+                    android:text="Senin"
+                    android:textColor="#FFFFFF"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/dayTuesday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_schedule_day_unselected"
+                    android:gravity="center"
+                    android:text="Selasa"
+                    android:textColor="#52647A"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/dayWednesday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_schedule_day_unselected"
+                    android:gravity="center"
+                    android:text="Rabu"
+                    android:textColor="#52647A"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/dayThursday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_schedule_day_unselected"
+                    android:gravity="center"
+                    android:text="Kamis"
+                    android:textColor="#52647A"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/dayFriday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_schedule_day_unselected"
+                    android:gravity="center"
+                    android:text="Jumat"
+                    android:textColor="#52647A"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/daySaturday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:layout_marginEnd="8dp"
+                    android:background="@drawable/bg_schedule_day_unselected"
+                    android:gravity="center"
+                    android:text="Sabtu"
+                    android:textColor="#52647A"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/daySunday"
+                    android:layout_width="68dp"
+                    android:layout_height="42dp"
+                    android:background="@drawable/bg_schedule_day_unselected"
+                    android:gravity="center"
+                    android:text="Minggu"
+                    android:textColor="#52647A"
+                    android:textSize="13sp" />
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView
+            android:id="@+id/tvScheduleTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jadwal Praktik Hari Senin"
+            android:textColor="#172B4D"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="14dp" />
+
+        <!-- DOKTER MAYA -->
+        <LinearLayout
+            android:id="@+id/cardDoctorMaya"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_schedule_doctor_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="dr. Maya Pratiwi, Sp.PD"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Penyakit Dalam"
+                android:textColor="#8290A5"
+                android:textSize="13sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jam Praktik  •  08.00 - 11.00 WIB"
+                android:textColor="#2260FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/btnScheduleMaya"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#2260FF"
+                android:text="Buat Janji"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- DOKTER HENDRO -->
+        <LinearLayout
+            android:id="@+id/cardDoctorHendro"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_schedule_doctor_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="dr. Hendro, Sp.D.V.E"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kulit dan Kelamin"
+                android:textColor="#8290A5"
+                android:textSize="13sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jam Praktik  •  13.00 - 16.00 WIB"
+                android:textColor="#2260FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/btnScheduleHendro"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#2260FF"
+                android:text="Buat Janji"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- DOKTER DANI -->
+        <LinearLayout
+            android:id="@+id/cardDoctorDani"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_schedule_doctor_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="dr. Dani Hartono, Sp.OG"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kandungan"
+                android:textColor="#8290A5"
+                android:textSize="13sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jam Praktik  •  09.00 - 12.00 WIB"
+                android:textColor="#2260FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/btnScheduleDani"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#2260FF"
+                android:text="Buat Janji"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- DOKTER AULIA -->
+        <LinearLayout
+            android:id="@+id/cardDoctorAulia"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_schedule_doctor_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="dr. Aulia Rahman, Sp.A"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Kesehatan Anak"
+                android:textColor="#8290A5"
+                android:textSize="13sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jam Praktik  •  10.00 - 13.00 WIB"
+                android:textColor="#2260FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/btnScheduleAulia"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#2260FF"
+                android:text="Buat Janji"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- DOKTER NINA -->
+        <LinearLayout
+            android:id="@+id/cardDoctorNina"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_schedule_doctor_card"
+            android:padding="16dp"
+            android:layout_marginBottom="14dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="dr. Nina Wijaya, Sp.N"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Saraf"
+                android:textColor="#8290A5"
+                android:textSize="13sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jam Praktik  •  14.00 - 17.00 WIB"
+                android:textColor="#2260FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/btnScheduleNina"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#2260FF"
+                android:text="Buat Janji"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <!-- DOKTER FIKRI -->
+        <LinearLayout
+            android:id="@+id/cardDoctorFikri"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_schedule_doctor_card"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="dr. Fikri Maulana, Sp.JP"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jantung dan Pembuluh Darah"
+                android:textColor="#8290A5"
+                android:textSize="13sp"
+                android:layout_marginTop="3dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Jam Praktik  •  15.00 - 18.00 WIB"
+                android:textColor="#2260FF"
+                android:textSize="13sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/btnScheduleFikri"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="14dp"
+                android:backgroundTint="#2260FF"
+                android:text="Buat Janji"
+                android:textColor="#FFFFFF"
+                android:textAllCaps="false" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvClinicClosed"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:gravity="center"
+            android:padding="24dp"
+            android:text="Tidak ada jadwal praktik dokter pada hari ini."
+            android:textColor="#8290A5"
+            android:textSize="14sp"
+            android:lineSpacingExtra="5dp" />
+
+    </LinearLayout>
+</ScrollView>

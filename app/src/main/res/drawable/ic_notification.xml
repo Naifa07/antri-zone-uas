@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Badan lonceng -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,33 L15,29 L15,20 C15,14.5 18.5,10 24,10 C29.5,10 33,14.5 33,20 L33,29 L36,33 Z" />
+
+    <!-- Bagian bawah lonceng -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M12,33 L36,33" />
+
+    <!-- Pengait atas -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M21,8 C21,5 27,5 27,8" />
+
+    <!-- Bandul lonceng -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M21,37 C22,40 26,40 27,37" />
+
+</vector>

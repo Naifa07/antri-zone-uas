@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Bingkai kalender -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M10,10 L34,10 C35.7,10 37,11.3 37,13 L37,34 C37,35.7 35.7,37 34,37 L10,37 C8.3,37 7,35.7 7,34 L7,13 C7,11.3 8.3,10 10,10 Z" />
+
+    <!-- Pengait kalender -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M15,6 L15,14 M29,6 L29,14" />
+
+    <!-- Garis pemisah -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M7,19 L37,19" />
+
+    <!-- Tanggal kalender -->
+    <path
+        android:fillColor="#2260FF"
+        android:pathData="M13,24 L16,24 L16,27 L13,27 Z M21,24 L24,24 L24,27 L21,27 Z M13,30 L16,30 L16,33 L13,33 Z" />
+
+    <!-- Lingkaran jam -->
+    <path
+        android:fillColor="#EAF2FF"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.5"
+        android:pathData="M35,27 C39.4,27 43,30.6 43,35 C43,39.4 39.4,43 35,43 C30.6,43 27,39.4 27,35 C27,30.6 30.6,27 35,27 Z" />
+
+    <!-- Jarum jam -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M35,30 L35,35 L39,37" />
+
+</vector>

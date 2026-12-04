@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Bagian utama stetoskop berbentuk U -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M16,6 L14,6 C10.7,6 8,8.7 8,12 L8,18 C8,25 13,29 20,29 C27,29 32,25 32,18 L32,12 C32,8.7 29.3,6 26,6 L24,6" />
+
+    <!-- Selang menuju kepala stetoskop -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M20,29 L20,32 C20,37 16,40 12,40 C8,40 6,37 6,33" />
+
+    <!-- Lingkaran kepala stetoskop -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2260FF"
+        android:strokeWidth="2.8"
+        android:pathData="M6,25 A4,4 0,1 0,6 33 A4,4 0,1 0,6 25" />
+
+</vector>

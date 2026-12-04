@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <FrameLayout
+        android:id="@+id/logoGroup"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center">
+
+        <!-- Background kotak biru -->
+        <View
+            android:id="@+id/logoBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_logo_blue"
+            android:alpha="0"
+            android:scaleX="0.2"
+            android:scaleY="0.2" />
+
+        <!-- Ripple toska -->
+        <ImageView
+            android:id="@+id/rippleZone"
+            android:layout_width="54dp"
+            android:layout_height="20dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="19dp"
+            android:src="@drawable/bg_ripple"
+            android:scaleType="fitXY"
+            android:alpha="0"
+            android:scaleX="0.5"
+            android:scaleY="0.5" />
+
+        <!-- Pin lokasi -->
+        <ImageView
+            android:id="@+id/logoPin"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:paddingBottom="16dp"
+            android:src="@drawable/ic_pin_blue"
+            android:scaleType="fitCenter"
+            android:translationY="-300dp" />
+
+        <!-- Garis detak jantung -->
+        <ImageView
+            android:id="@+id/heartbeatLine"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:paddingBottom="12dp"
+            android:src="@drawable/ic_heartbeat_white"
+            android:scaleType="fitCenter"
+            android:alpha="0"
+            android:scaleX="0"
+            android:transformPivotX="44dp" />
+
+        <!-- Titik oval toska -->
+        <View
+            android:id="@+id/logoRippleCenter"
+            android:layout_width="30dp"
+            android:layout_height="8dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/bg_ripple_center"
+            android:alpha="0" />
+
+    </FrameLayout>
+
+
+    <!-- Tulisan logo -->
+    <LinearLayout
+        android:id="@+id/brandTextContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="75dp"
+        android:orientation="vertical"
+        android:alpha="0"
+        android:visibility="invisible">
+
+        <TextView
+            android:id="@+id/textAntri"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pt_serif_italic"
+            android:text="Antri "
+            android:textColor="#000000"
+            android:textSize="33sp" />
+
+        <TextView
+            android:id="@+id/textZone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pt_serif_bold_italic"
+            android:text="Zone"
+            android:textColor="#2260FF"
+            android:textSize="33sp" />
+
+        <TextView
+            android:id="@+id/taglineFirst"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Antrinya disini,"
+            android:textColor="#16A085"
+            android:textSize="15sp" />
+
+        <TextView
+            android:id="@+id/taglineSecond"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="sehatnya disana."
+            android:textColor="#16A085"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+
+
+</FrameLayout>

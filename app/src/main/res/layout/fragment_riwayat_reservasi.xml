@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F9FD"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Riwayat Reservasi"
+            android:textColor="#172B4D"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pantau semua janji konsultasi Anda"
+            android:textColor="#8491A5"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="26dp" />
+
+        <!-- RINGKASAN RIWAYAT -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_history_summary"
+            android:padding="18dp"
+            android:layout_marginBottom="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AKTIVITAS RESERVASI"
+                android:textColor="#DCE8FF"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08" />
+
+            <TextView
+                android:id="@+id/tvHistoryCount"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="0 Reservasi"
+                android:textColor="#FFFFFF"
+                android:textSize="21sp"
+                android:textStyle="bold"
+                android:layout_marginTop="9dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Semua jadwal konsultasi Anda tersimpan di sini."
+                android:textColor="#E0E9FF"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+
+        </LinearLayout>
+
+        <!-- JUDUL DAFTAR -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Daftar Reservasi"
+            android:textColor="#172B4D"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="13dp" />
+
+        <!-- DAFTAR RESERVASI AKTIF DAN SELESAI -->
+        <LinearLayout
+            android:id="@+id/reservationListContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <!-- EMPTY STATE -->
+        <LinearLayout
+            android:id="@+id/layoutEmptyHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="250dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:background="@drawable/bg_history_empty"
+            android:padding="24dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="68dp"
+                android:layout_height="68dp"
+                android:padding="18dp"
+                android:background="@drawable/bg_history_icon"
+                android:src="@drawable/ic_history_reservation"
+                android:scaleType="fitCenter"
+                android:layout_marginBottom="17dp"
+                android:contentDescription="Ikon riwayat reservasi" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Belum Ada Reservasi"
+                android:textColor="#172B4D"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Reservasi yang Anda buat akan muncul di sini. Yuk, buat janji konsultasi pertama Anda!"
+                android:textColor="#8491A5"
+                android:textSize="12sp"
+                android:gravity="center"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="9dp" />
+
+            <TextView
+                android:id="@+id/btnBuatReservasi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Buat Reservasi"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:padding="13dp"
+                android:background="@drawable/bg_primary_button"
+                android:layout_marginTop="20dp"
+                android:clickable="true"
+                android:focusable="true" />
+
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="12dp" />
+
+    </LinearLayout>
+
+</ScrollView>

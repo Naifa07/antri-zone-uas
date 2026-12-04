@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kalender"
+            android:textColor="#2260FF"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="Pantau jadwal konsultasi dan reservasi doktermu."
+            android:textColor="#8793A5"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="vertical"
+            android:padding="17dp"
+            android:background="@drawable/bg_calendar_card">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/btnPreviousMonth"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_calendar_arrow"
+                    android:gravity="center"
+                    android:text="‹"
+                    android:textColor="#2260FF"
+                    android:textSize="27sp" />
+
+                <TextView
+                    android:id="@+id/tvCalendarMonth"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:text="Desember 2026"
+                    android:textColor="#24436B"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/btnNextMonth"
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_calendar_arrow"
+                    android:gravity="center"
+                    android:text="›"
+                    android:textColor="#2260FF"
+                    android:textSize="27sp" />
+            </LinearLayout>
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="19dp"
+                android:columnCount="7">
+
+                <TextView style="@style/CalendarDayHeader" android:text="Min" />
+                <TextView style="@style/CalendarDayHeader" android:text="Sen" />
+                <TextView style="@style/CalendarDayHeader" android:text="Sel" />
+                <TextView style="@style/CalendarDayHeader" android:text="Rab" />
+                <TextView style="@style/CalendarDayHeader" android:text="Kam" />
+                <TextView style="@style/CalendarDayHeader" android:text="Jum" />
+                <TextView style="@style/CalendarDayHeader" android:text="Sab" />
+            </GridLayout>
+
+            <GridLayout
+                android:id="@+id/calendarGrid"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:columnCount="7" />
+
+            <!-- LEGENDA -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="17dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <View
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:background="@drawable/bg_calendar_today_legend" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="Hari ini"
+                    android:textColor="#75849A"
+                    android:textSize="11sp" />
+
+                <View
+                    android:layout_width="10dp"
+                    android:layout_height="10dp"
+                    android:layout_marginStart="17dp"
+                    android:background="@drawable/bg_calendar_dot" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:text="Ada jadwal"
+                    android:textColor="#75849A"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- INFORMASI TANGGAL YANG DIPILIH -->
+        <TextView
+            android:id="@+id/tvCalendarSelectionInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text=""
+            android:textColor="#52647A"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <!-- JADWAL MENDATANG -->
+        <TextView
+            android:id="@+id/tvUpcomingTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="27dp"
+            android:text="Jadwal Mendatang"
+            android:textColor="#24344D"
+            android:textSize="19sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Daftar jadwal konsultasimu"
+            android:textColor="#98A2B3"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:id="@+id/upcomingScheduleContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="vertical" />
+
+        <!-- PESAN ERROR -->
+        <TextView
+            android:id="@+id/tvCalendarError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Gagal mengambil data reservasi."
+            android:textColor="#D14343"
+            android:textSize="13sp"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/btnReloadCalendar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_calendar_arrow"
+            android:gravity="center"
+            android:padding="12dp"
+            android:text="Muat Ulang"
+            android:textColor="#2260FF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <!-- TOMBOL BUAT RESERVASI -->
+        <TextView
+            android:id="@+id/btnCreateReservation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_calendar_arrow"
+            android:gravity="center"
+            android:padding="13dp"
+            android:text="Buat Reservasi"
+            android:textColor="#2260FF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="20dp" />
+
+    </LinearLayout>
+</ScrollView>

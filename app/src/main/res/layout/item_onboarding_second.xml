@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!-- Logo ANTRI ZONE -->
+    <FrameLayout
+        android:id="@+id/imgLogoSecond"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="175dp">
+
+        <!-- Background biru -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_logo_blue" />
+
+        <!-- Ripple toska -->
+        <ImageView
+            android:layout_width="45dp"
+            android:layout_height="17dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:src="@drawable/bg_ripple"
+            android:scaleType="fitXY" />
+
+        <!-- Pin lokasi putih -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:paddingBottom="18dp"
+            android:src="@drawable/ic_pin_blue"
+            app:tint="#FFFFFF"
+            android:scaleType="fitCenter" />
+
+        <!-- Garis detak jantung biru -->
+        <ImageView
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:paddingBottom="10dp"
+            android:src="@drawable/ic_heartbeat_white"
+            app:tint="#2260FF"
+            android:scaleType="fitCenter" />
+
+        <!-- Ripple center -->
+        <View
+            android:layout_width="25dp"
+            android:layout_height="7dp"
+            android:layout_gravity="bottom|center_horizontal"
+            android:layout_marginBottom="25dp"
+            android:background="@drawable/bg_ripple_center" />
+
+    </FrameLayout>
+
+    <!-- Nama aplikasi dan tagline -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="280dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pt_serif_italic"
+                android:text="Antri "
+                android:textColor="#000000"
+                android:textSize="36sp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pt_serif_bold_italic"
+                android:text="Zone"
+                android:textColor="#2260FF"
+                android:textSize="36sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:text="Sehat dimulai\n dari antrian yang tenang"
+            android:textColor="#78869A"
+            android:textSize="16sp"
+            android:lineSpacingExtra="5dp" />
+
+    </LinearLayout>
+
+    <!-- Tombol -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:layout_marginTop="120dp"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnOnboardingLogin"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#2260FF"
+            android:text="Masuk"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp" />
+
+        <Button
+            android:id="@+id/btnOnboardingRegister"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="16dp"
+            android:backgroundTint="#CAD6FF"
+            android:text="Daftar Akun"
+            android:textAllCaps="false"
+            android:textColor="#2260FF"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+</FrameLayout>

@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FF"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- HEADER BRAND -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="25dp">
+
+            <FrameLayout
+                android:layout_width="42dp"
+                android:layout_height="42dp">
+
+                <!-- Background biru -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/bg_logo_blue" />
+
+                <!-- Ripple toska -->
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="9dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginBottom="8dp"
+                    android:src="@drawable/bg_ripple"
+                    android:scaleType="fitXY" />
+
+                <!-- Pin lokasi putih -->
+                <ImageView
+                    android:layout_width="42dp"
+                    android:layout_height="42dp"
+                    android:paddingBottom="8dp"
+                    android:src="@drawable/ic_pin_blue"
+                    app:tint="#FFFFFF"
+                    android:scaleType="fitCenter" />
+
+                <!-- Garis detak jantung biru -->
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:paddingBottom="4dp"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/ic_heartbeat_white"
+                    app:tint="#2260FF" />
+
+                <!-- Ripple center -->
+                <View
+                    android:layout_width="11dp"
+                    android:layout_height="3dp"
+                    android:layout_gravity="bottom|center_horizontal"
+                    android:layout_marginBottom="11dp"
+                    android:background="@drawable/bg_ripple_center" />
+
+            </FrameLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="11dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Antri Zone"
+                    android:textColor="#2260FF"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Layanan reservasi kesehatan"
+                    android:textColor="#8996AA"
+                    android:textSize="11sp" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- JUDUL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Buat Janji Temu"
+            android:textColor="#172B4D"
+            android:textSize="27sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Atur jadwal konsultasi dengan dokter pilihanmu."
+            android:textColor="#8491A5"
+            android:textSize="13sp"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="25dp" />
+
+        <!-- DOKTER PILIHAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dokter Pilihan"
+            android:textColor="#172B4D"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="11dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"
+            android:background="@drawable/bg_reservation_card"
+            android:elevation="2dp"
+            android:layout_marginBottom="25dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <LinearLayout
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:gravity="center"
+                    android:background="#EAF0FF">
+
+                    <TextView
+                        android:id="@+id/tvReservationInitials"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:gravity="center"
+                        android:text="MP"
+                        android:textColor="#2260FF"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:background="#EAF0FF" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:layout_marginStart="13dp">
+
+                    <TextView
+                        android:id="@+id/tvReservationDoctor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Belum memilih dokter"
+                        android:textColor="#172B4D"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvReservationSpecialty"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Silakan pilih dokter terlebih dahulu"
+                        android:textColor="#8291A5"
+                        android:textSize="12sp"
+                        android:layout_marginTop="4dp" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#EDF1F7"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="12dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="✓  Dokter pilihan Anda"
+                android:textColor="#159B78"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- DATA PASIEN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Informasi Pasien"
+            android:textColor="#172B4D"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Lengkapi informasi berikut dengan benar."
+            android:textColor="#8996AA"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="17dp" />
+
+        <!-- NAMA -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nama Lengkap"
+            android:textColor="#52647A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etPatientName"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_reservation_input"
+            android:hint="Masukkan nama lengkap"
+            android:paddingHorizontal="15dp"
+            android:textColor="#172B4D"
+            android:textColorHint="#A0AABD"
+            android:textSize="14sp"
+            android:inputType="textPersonName"
+            android:singleLine="true"
+            android:layout_marginBottom="17dp" />
+
+        <!-- TELEPON -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nomor Telepon"
+            android:textColor="#52647A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etPatientPhone"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_reservation_input"
+            android:hint="Masukkan nomor telepon"
+            android:paddingHorizontal="15dp"
+            android:textColor="#172B4D"
+            android:textColorHint="#A0AABD"
+            android:textSize="14sp"
+            android:inputType="phone"
+            android:singleLine="true"
+            android:layout_marginBottom="17dp" />
+
+        <!-- JENIS KELAMIN -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jenis Kelamin"
+            android:textColor="#52647A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <RadioGroup
+            android:id="@+id/rgPatientGender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:background="@drawable/bg_reservation_input"
+            android:padding="12dp"
+            android:layout_marginBottom="26dp">
+
+            <RadioButton
+                android:id="@+id/rbMale"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Laki-laki"
+                android:textColor="#52647A"
+                android:textSize="13sp"
+                app:buttonTint="#2260FF" />
+
+            <RadioButton
+                android:id="@+id/rbFemale"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Perempuan"
+                android:textColor="#52647A"
+                android:textSize="13sp"
+                app:buttonTint="#2260FF" />
+
+        </RadioGroup>
+
+        <!-- JADWAL -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Jadwal Konsultasi"
+            android:textColor="#172B4D"
+            android:textSize="17sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pilih waktu kunjungan yang tersedia."
+            android:textColor="#8996AA"
+            android:textSize="12sp"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="17dp" />
+
+        <!-- TANGGAL -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tanggal Kunjungan"
+            android:textColor="#52647A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp" />
+
+        <TextView
+            android:id="@+id/tvReservationDate"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_reservation_input"
+            android:gravity="center_vertical"
+            android:paddingHorizontal="15dp"
+            android:text="Pilih tanggal konsultasi"
+            android:textColor="#8291A5"
+            android:textSize="14sp"
+            android:drawableEnd="@drawable/ic_calendar_modern"
+            android:drawablePadding="10dp"
+            android:layout_marginBottom="17dp" />
+
+        <!-- JAM -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jam Konsultasi"
+            android:textColor="#52647A"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp" />
+
+        <Spinner
+            android:id="@+id/spinnerReservationTime"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:background="@drawable/bg_reservation_spinner"
+            android:paddingStart="15dp"
+            android:paddingEnd="45dp"
+            android:spinnerMode="dropdown"
+            android:layout_marginBottom="26dp" />
+
+        <!-- KELUHAN -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Keluhan atau Keperluan"
+            android:textColor="#172B4D"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="7dp" />
+
+        <EditText
+            android:id="@+id/etReservationComplaint"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:background="@drawable/bg_reservation_input"
+            android:gravity="top|start"
+            android:hint="Ceritakan keluhan atau keperluan konsultasi..."
+            android:padding="15dp"
+            android:textColor="#172B4D"
+            android:textColorHint="#A0AABD"
+            android:textSize="14sp"
+            android:inputType="textMultiLine"
+            android:layout_marginBottom="24dp" />
+
+        <!-- RINGKASAN -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_reservation_card"
+            android:padding="16dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Periksa Kembali Reservasi"
+                android:textColor="#172B4D"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pastikan seluruh data yang kamu masukkan sudah benar sebelum membuat reservasi."
+                android:textColor="#8291A5"
+                android:textSize="12sp"
+                android:lineSpacingExtra="3dp"
+                android:layout_marginTop="6dp" />
+
+        </LinearLayout>
+
+        <!-- TOMBOL -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnConfirmReservation"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Buat Reservasi"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:textAllCaps="false"
+            android:elevation="3dp"
+            app:backgroundTint="#2260FF"
+            app:cornerRadius="16dp"
+            app:rippleColor="#6688FF" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Antri Zone  •  Reservasi lebih mudah dan teratur"
+            android:textColor="#A0AABD"
+            android:textSize="11sp"
+            android:gravity="center"
+            android:layout_marginTop="15dp"
+            android:layout_marginBottom="22dp" />
+
+    </LinearLayout>
+
+</ScrollView>
