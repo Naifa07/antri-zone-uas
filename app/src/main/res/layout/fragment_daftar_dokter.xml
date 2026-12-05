@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#F7F9FE"
@@ -32,14 +33,45 @@
             android:layout_marginTop="6dp"
             android:layout_marginBottom="20dp" />
 
+        <!-- PENCARIAN DOKTER -->
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/layoutSearchDoctor"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:layout_marginEnd="6dp"
+            android:layout_marginBottom="10dp"
+            android:hint="@string/cari_dokter_atau_spesialis"
+            app:boxBackgroundColor="#FFFFFF"
+            app:boxCornerRadiusBottomEnd="14dp"
+            app:boxCornerRadiusBottomStart="14dp"
+            app:boxCornerRadiusTopEnd="14dp"
+            app:boxCornerRadiusTopStart="14dp"
+            app:endIconMode="clear_text"
+            app:startIconDrawable="@drawable/ic_search"
+            app:startIconTint="#8291A5">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/etSearchDoctor"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLines="1" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
         <!-- BARIS 1 -->
         <LinearLayout
+            android:id="@+id/rowDokter1"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
             <!-- DOKTER MAYA -->
             <LinearLayout
+                android:id="@+id/cardMaya"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -102,6 +134,7 @@
 
             <!-- DOKTER HENDRO -->
             <LinearLayout
+                android:id="@+id/cardHendro"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -165,12 +198,14 @@
 
         <!-- BARIS 2 -->
         <LinearLayout
+            android:id="@+id/rowDokter2"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
             <!-- DOKTER DANI -->
             <LinearLayout
+                android:id="@+id/cardDani"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -233,6 +268,7 @@
 
             <!-- DOKTER AULIA -->
             <LinearLayout
+                android:id="@+id/cardAulia"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -296,12 +332,14 @@
 
         <!-- BARIS 3 -->
         <LinearLayout
+            android:id="@+id/rowDokter3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="horizontal">
 
             <!-- DOKTER Nina -->
             <LinearLayout
+                android:id="@+id/cardNina"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -364,6 +402,7 @@
 
             <!-- DOKTER FIKRI -->
             <LinearLayout
+                android:id="@+id/cardFikri"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
@@ -423,6 +462,35 @@
                     android:textSize="12sp" />
 
             </LinearLayout>
+        </LinearLayout>
+
+        <!-- PESAN DOKTER TIDAK DITEMUKAN -->
+        <LinearLayout
+            android:id="@+id/layoutDoctorNotFound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="28dp"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/dokter_tidak_ditemukan"
+                android:textColor="#172B4D"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="@string/coba_kata_kunci_lain"
+                android:textColor="#64748B"
+                android:textSize="13sp" />
+
         </LinearLayout>
 
         <TextView

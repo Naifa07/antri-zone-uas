@@ -4,17 +4,22 @@ import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
+import android.text.InputFilter
 import android.text.InputType
 import android.text.TextUtils
 import android.view.Gravity
 import android.view.View
-import android.widget.EditText
+import android.view.WindowManager
 import android.widget.LinearLayout
 import android.widget.ProgressBar
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
+import androidx.core.widget.doAfterTextChanged
 import androidx.fragment.app.Fragment
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import com.google.android.material.textfield.TextInputEditText
+import com.google.android.material.textfield.TextInputLayout
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.firestore.DocumentSnapshot
 import com.google.firebase.firestore.FirebaseFirestore
@@ -699,17 +704,141 @@ class RiwayatReservasiFragment :
         jam: String
     ) {
 
-        AlertDialog.Builder(requireContext())
-            .setTitle("Batalkan Reservasi?")
-            .setMessage(
-                "Batalkan reservasi $nomorAntrean dengan $dokter " +
-                        "pada $tanggal, $jam?"
-            )
-            .setNegativeButton("Kembali", null)
-            .setPositiveButton("Batalkan") { _, _ ->
-                batalkanReservasi(documentId)
+        tampilkanDialogKonfirmasi(
+            warnaAksen = "#F59E0B",
+            warnaLatar = "#FFF7E6",
+            judul = "Batalkan Reservasi?",
+            pesan = "Jadwal ini akan dilepas untuk pasien lain.",
+            ringkasan = "$nomorAntrean  •  $dokter\n$tanggal, $jam",
+            labelAksi = "Batalkan"
+        ) {
+            batalkanReservasi(documentId)
+        }
+    }
+
+    // =====================================================
+    // DIALOG KONFIRMASI (dipakai untuk batalkan dan hapus)
+    // =====================================================
+
+    private fun tampilkanDialogKonfirmasi(
+        warnaAksen: String,
+        warnaLatar: String,
+        judul: String,
+        pesan: String,
+        ringkasan: String,
+        labelAksi: String,
+        aksi: () -> Unit
+    ) {
+
+        val aksen = Color.parseColor(warnaAksen)
+
+        val lencana = TextView(requireContext()).apply {
+
+            text = "!"
+            textSize = 26f
+            setTypeface(null, Typeface.BOLD)
+            setTextColor(aksen)
+            gravity = Gravity.CENTER
+
+            background = GradientDrawable().apply {
+                shape = GradientDrawable.OVAL
+                setColor(Color.parseColor(warnaLatar))
             }
-            .show()
+        }
+
+        val teksJudul = TextView(requireContext()).apply {
+
+            text = judul
+            textSize = 19f
+            setTypeface(null, Typeface.BOLD)
+            setTextColor(Color.parseColor("#172B4D"))
+            gravity = Gravity.CENTER
+        }
+
+        val teksPesan = TextView(requireContext()).apply {
+
+            text = pesan
+            textSize = 14f
+            setTextColor(Color.parseColor("#64748B"))
+            gravity = Gravity.CENTER
+        }
+
+        val kotakRingkasan = TextView(requireContext()).apply {
+
+            text = ringkasan
+            textSize = 13f
+            setTypeface(null, Typeface.BOLD)
+            setTextColor(Color.parseColor("#172B4D"))
+            gravity = Gravity.CENTER
+
+            setPadding(dp(14), dp(12), dp(14), dp(12))
+
+            background = GradientDrawable().apply {
+                setColor(Color.parseColor("#F4F6FA"))
+                cornerRadius = dp(12).toFloat()
+            }
+        }
+
+        val isi = LinearLayout(requireContext()).apply {
+
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER_HORIZONTAL
+            setPadding(dp(24), dp(28), dp(24), dp(4))
+
+            addView(
+                lencana,
+                LinearLayout.LayoutParams(dp(60), dp(60))
+            )
+
+            addView(
+                teksJudul,
+                LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply {
+                    topMargin = dp(16)
+                }
+            )
+
+            addView(
+                teksPesan,
+                LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply {
+                    topMargin = dp(8)
+                }
+            )
+
+            addView(
+                kotakRingkasan,
+                LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply {
+                    topMargin = dp(16)
+                }
+            )
+        }
+
+        val dialog = MaterialAlertDialogBuilder(requireContext())
+            .setView(isi)
+            .setNegativeButton("Kembali", null)
+            .setPositiveButton(labelAksi) { _, _ ->
+                aksi()
+            }
+            .create()
+
+        dialog.setOnShowListener {
+
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE)
+                .setTextColor(aksen)
+
+            dialog.getButton(AlertDialog.BUTTON_NEGATIVE)
+                .setTextColor(Color.parseColor("#64748B"))
+        }
+
+        dialog.show()
     }
 
     // =====================================================
@@ -843,9 +972,26 @@ class RiwayatReservasiFragment :
         keluhanSekarang: String
     ) {
 
-        val kolomKeluhan = EditText(requireContext()).apply {
+        // Kolom isian bergaya Material (garis tepi, label, penghitung)
+        val kolomKeluhan = TextInputLayout(
+            requireContext(),
+            null,
+            com.google.android.material.R.attr.textInputOutlinedStyle
+        ).apply {
 
-            hint = "Tuliskan keluhan atau keperluan"
+            hint = "Keluhan atau keperluan"
+            isCounterEnabled = true
+            counterMaxLength = 300
+
+            setBoxCornerRadii(
+                dp(12).toFloat(),
+                dp(12).toFloat(),
+                dp(12).toFloat(),
+                dp(12).toFloat()
+            )
+        }
+
+        val isian = TextInputEditText(kolomKeluhan.context).apply {
 
             inputType = InputType.TYPE_CLASS_TEXT or
                     InputType.TYPE_TEXT_FLAG_MULTI_LINE or
@@ -857,13 +1003,34 @@ class RiwayatReservasiFragment :
 
             if (keluhanSekarang != "-") {
                 setText(keluhanSekarang)
-                setSelection(text.length)
+                setSelection(text?.length ?: 0)
             }
+
+            filters = arrayOf(InputFilter.LengthFilter(300))
+        }
+
+        kolomKeluhan.addView(isian)
+
+        val keterangan = TextView(requireContext()).apply {
+            text = "Perbarui keluhan atau keperluanmu untuk pemeriksaan ini."
+            textSize = 13f
+            setTextColor(Color.parseColor("#64748B"))
         }
 
         val pembungkus = LinearLayout(requireContext()).apply {
 
-            setPadding(dp(20), dp(8), dp(20), 0)
+            orientation = LinearLayout.VERTICAL
+            setPadding(dp(24), dp(8), dp(24), 0)
+
+            addView(
+                keterangan,
+                LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                ).apply {
+                    bottomMargin = dp(16)
+                }
+            )
 
             addView(
                 kolomKeluhan,
@@ -874,32 +1041,37 @@ class RiwayatReservasiFragment :
             )
         }
 
-        val dialog = AlertDialog.Builder(requireContext())
+        val dialog = MaterialAlertDialogBuilder(requireContext())
             .setTitle("Ubah Keluhan")
             .setView(pembungkus)
             .setNegativeButton("Batal", null)
             .setPositiveButton("Simpan", null)
             .create()
 
+        // Pesan error hilang begitu pasien mulai mengetik lagi
+        isian.doAfterTextChanged {
+            kolomKeluhan.error = null
+        }
+
         // Tombol Simpan diatur manual supaya dialog tidak menutup
         // kalau isian belum valid.
         dialog.setOnShowListener {
+
+            isian.requestFocus()
+
+            dialog.window?.setSoftInputMode(
+                WindowManager.LayoutParams.SOFT_INPUT_STATE_VISIBLE
+            )
 
             dialog.getButton(AlertDialog.BUTTON_POSITIVE)
                 .setOnClickListener {
 
                     val keluhanBaru =
-                        kolomKeluhan.text.toString().trim()
+                        isian.text?.toString()?.trim().orEmpty()
 
                     if (keluhanBaru.isEmpty()) {
                         kolomKeluhan.error =
                             "Keluhan tidak boleh kosong"
-                        return@setOnClickListener
-                    }
-
-                    if (keluhanBaru.length > 300) {
-                        kolomKeluhan.error =
-                            "Maksimal 300 karakter"
                         return@setOnClickListener
                     }
 
@@ -970,18 +1142,16 @@ class RiwayatReservasiFragment :
         tanggal: String
     ) {
 
-        AlertDialog.Builder(requireContext())
-            .setTitle("Hapus Reservasi?")
-            .setMessage(
-                "Reservasi $nomorAntrean dengan $dokter " +
-                        "pada $tanggal akan dihapus permanen " +
-                        "dan tidak bisa dikembalikan."
-            )
-            .setNegativeButton("Kembali", null)
-            .setPositiveButton("Hapus") { _, _ ->
-                hapusReservasi(documentId)
-            }
-            .show()
+        tampilkanDialogKonfirmasi(
+            warnaAksen = "#DC3545",
+            warnaLatar = "#FFF0F0",
+            judul = "Hapus Reservasi?",
+            pesan = "Data dihapus permanen dan tidak bisa dikembalikan.",
+            ringkasan = "$nomorAntrean  •  $dokter\n$tanggal",
+            labelAksi = "Hapus"
+        ) {
+            hapusReservasi(documentId)
+        }
     }
 
     private fun hapusReservasi(documentId: String) {

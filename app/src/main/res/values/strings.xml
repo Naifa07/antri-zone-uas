@@ -165,4 +165,8 @@
     <string name="sehatnya_disana">sehatnya disana.</string>
     <string name="sehat_dimulai_n_dari_antrian_yang">Sehat dimulai\n dari antrian yang tenang</string>
     <string name="daftar_akun">Daftar Akun</string>
+
+    <string name="cari_dokter_atau_spesialis">Cari dokter atau spesialis</string>
+    <string name="dokter_tidak_ditemukan">Dokter tidak ditemukan</string>
+    <string name="coba_kata_kunci_lain">Coba kata kunci lain, misalnya nama dokter atau spesialisnya.</string>
 </resources>

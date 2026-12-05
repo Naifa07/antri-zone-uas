@@ -1,7 +1,29 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.MediQueue" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+
+    <style name="Base.Theme.AntriZone" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- Tema terang dipakai di semua mode, supaya tampilan konsisten
+             walau HP pengguna memakai mode gelap -->
+        <!-- Warna utama AntriZone -->
+        <item name="colorPrimary">#2260FF</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorControlActivated">#2260FF</item>
+
+        <!-- Warna sekunder -->
+        <item name="colorSecondary">#2260FF</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <!-- Warna latar aplikasi -->
+        <item name="android:colorBackground">#FFFFFF</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#172B4D</item>
+
+        <!-- Warna teks -->
+        <item name="android:textColorPrimary">#172B4D</item>
+        <item name="android:textColorSecondary">#8291A5</item>
+
     </style>
+
+    <style name="Theme.AntriZone." parent="Base.Theme.AntriZone" />
+
 </resources>
