@@ -4,9 +4,11 @@ import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.os.Bundle
+import android.text.InputType
 import android.text.TextUtils
 import android.view.Gravity
 import android.view.View
+import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ProgressBar
 import android.widget.TextView
@@ -33,6 +35,7 @@ class RiwayatReservasiFragment :
     private lateinit var btnBuatReservasi: TextView
 
     private val pembatalanDiproses = mutableSetOf<String>()
+    private val penghapusanDiproses = mutableSetOf<String>()
 
     private val localeIndonesia = Locale("id", "ID")
 
@@ -600,6 +603,23 @@ class RiwayatReservasiFragment :
 
         if (aktif) {
 
+            // TOMBOL UBAH KELUHAN (UPDATE)
+
+            val tombolUbah = buatTombol(
+                "Ubah Keluhan",
+                "#EAF0FF",
+                Color.parseColor("#2260FF")
+            )
+
+            tombolUbah.setOnClickListener {
+                dialogUbahKeluhan(documentId, keluhan)
+            }
+
+            kartu.addView(
+                tombolUbah,
+                buatLayoutTombol()
+            )
+
             val tombolBatal = buatTombol(
                 "Batalkan Reservasi",
                 "#FFF0F0",
@@ -638,6 +658,28 @@ class RiwayatReservasiFragment :
 
             kartu.addView(
                 tombolPesanLagi,
+                buatLayoutTombol()
+            )
+
+            // TOMBOL HAPUS (DELETE)
+
+            val tombolHapus = buatTombol(
+                "Hapus Reservasi",
+                "#FFF0F0",
+                Color.parseColor("#DC3545")
+            )
+
+            tombolHapus.setOnClickListener {
+                konfirmasiHapus(
+                    documentId = documentId,
+                    nomorAntrean = nomorAntrean,
+                    dokter = dokter,
+                    tanggal = tanggal
+                )
+            }
+
+            kartu.addView(
+                tombolHapus,
                 buatLayoutTombol()
             )
         }
@@ -788,6 +830,215 @@ class RiwayatReservasiFragment :
 
             tampilkanPesan(
                 "Gagal membatalkan: ${error.message}"
+            )
+        }
+    }
+
+    // =====================================================
+    // UBAH KELUHAN (UPDATE)
+    // =====================================================
+
+    private fun dialogUbahKeluhan(
+        documentId: String,
+        keluhanSekarang: String
+    ) {
+
+        val kolomKeluhan = EditText(requireContext()).apply {
+
+            hint = "Tuliskan keluhan atau keperluan"
+
+            inputType = InputType.TYPE_CLASS_TEXT or
+                    InputType.TYPE_TEXT_FLAG_MULTI_LINE or
+                    InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+
+            minLines = 3
+            maxLines = 6
+            gravity = Gravity.TOP or Gravity.START
+
+            if (keluhanSekarang != "-") {
+                setText(keluhanSekarang)
+                setSelection(text.length)
+            }
+        }
+
+        val pembungkus = LinearLayout(requireContext()).apply {
+
+            setPadding(dp(20), dp(8), dp(20), 0)
+
+            addView(
+                kolomKeluhan,
+                LinearLayout.LayoutParams(
+                    LinearLayout.LayoutParams.MATCH_PARENT,
+                    LinearLayout.LayoutParams.WRAP_CONTENT
+                )
+            )
+        }
+
+        val dialog = AlertDialog.Builder(requireContext())
+            .setTitle("Ubah Keluhan")
+            .setView(pembungkus)
+            .setNegativeButton("Batal", null)
+            .setPositiveButton("Simpan", null)
+            .create()
+
+        // Tombol Simpan diatur manual supaya dialog tidak menutup
+        // kalau isian belum valid.
+        dialog.setOnShowListener {
+
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE)
+                .setOnClickListener {
+
+                    val keluhanBaru =
+                        kolomKeluhan.text.toString().trim()
+
+                    if (keluhanBaru.isEmpty()) {
+                        kolomKeluhan.error =
+                            "Keluhan tidak boleh kosong"
+                        return@setOnClickListener
+                    }
+
+                    if (keluhanBaru.length > 300) {
+                        kolomKeluhan.error =
+                            "Maksimal 300 karakter"
+                        return@setOnClickListener
+                    }
+
+                    dialog.dismiss()
+
+                    if (keluhanBaru != keluhanSekarang) {
+                        simpanKeluhan(documentId, keluhanBaru)
+                    }
+                }
+        }
+
+        dialog.show()
+    }
+
+    private fun simpanKeluhan(
+        documentId: String,
+        keluhanBaru: String
+    ) {
+
+        val reservationRef = db.collection("reservations")
+            .document(documentId)
+
+        db.runTransaction { transaction ->
+
+            val status = transaction.get(reservationRef)
+                .getString("status") ?: ""
+
+            if (!status.equals("Dikonfirmasi", true)) {
+                throw IllegalStateException(
+                    "Reservasi ini sudah tidak aktif."
+                )
+            }
+
+            transaction.update(
+                reservationRef,
+                "complaint",
+                keluhanBaru
+            )
+
+            null
+
+        }.addOnSuccessListener {
+
+            if (!isAdded) return@addOnSuccessListener
+
+            tampilkanPesan("Keluhan berhasil diperbarui")
+
+            ambilRiwayatReservasi()
+
+        }.addOnFailureListener { error ->
+
+            if (!isAdded) return@addOnFailureListener
+
+            tampilkanPesan(
+                "Gagal memperbarui keluhan: ${error.message}"
+            )
+        }
+    }
+
+    // =====================================================
+    // HAPUS RESERVASI (DELETE)
+    // =====================================================
+
+    private fun konfirmasiHapus(
+        documentId: String,
+        nomorAntrean: String,
+        dokter: String,
+        tanggal: String
+    ) {
+
+        AlertDialog.Builder(requireContext())
+            .setTitle("Hapus Reservasi?")
+            .setMessage(
+                "Reservasi $nomorAntrean dengan $dokter " +
+                        "pada $tanggal akan dihapus permanen " +
+                        "dan tidak bisa dikembalikan."
+            )
+            .setNegativeButton("Kembali", null)
+            .setPositiveButton("Hapus") { _, _ ->
+                hapusReservasi(documentId)
+            }
+            .show()
+    }
+
+    private fun hapusReservasi(documentId: String) {
+
+        if (!penghapusanDiproses.add(documentId)) {
+            return
+        }
+
+        val reservationRef = db.collection("reservations")
+            .document(documentId)
+
+        db.runTransaction { transaction ->
+
+            val snapshot = transaction.get(reservationRef)
+
+            val status = snapshot.getString("status") ?: ""
+
+            val waktuJanji = ambilWaktuJanji(
+                snapshot.getString("date") ?: "",
+                snapshot.getString("time") ?: ""
+            )
+
+            val masihAktif =
+                status.equals("Dikonfirmasi", true) &&
+                        (waktuJanji == null ||
+                                !waktuJanji.before(Date()))
+
+            // Reservasi aktif memegang nomor antrean dan kuota,
+            // jadi harus dibatalkan dulu sebelum boleh dihapus.
+            if (masihAktif) {
+                throw IllegalStateException(
+                    "Batalkan reservasi ini dulu sebelum menghapus."
+                )
+            }
+
+            transaction.delete(reservationRef)
+
+            null
+
+        }.addOnSuccessListener {
+
+            penghapusanDiproses.remove(documentId)
+
+            if (!isAdded) return@addOnSuccessListener
+
+            tampilkanPesan("Reservasi berhasil dihapus")
+
+            ambilRiwayatReservasi()
+
+        }.addOnFailureListener { error ->
+
+            penghapusanDiproses.remove(documentId)
+
+            if (!isAdded) return@addOnFailureListener
+
+            tampilkanPesan(
+                "Gagal menghapus: ${error.message}"
             )
         }
     }
