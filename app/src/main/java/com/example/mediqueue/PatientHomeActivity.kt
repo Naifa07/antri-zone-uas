@@ -8,6 +8,7 @@ import android.view.View
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
+import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
@@ -23,7 +24,12 @@ class PatientHomeActivity : AppCompatActivity() {
     private lateinit var navCalendar: LinearLayout
     private lateinit var navProfile: LinearLayout
 
+    private lateinit var backCallback: OnBackPressedCallback
+
     private var halamanAktif = "home"
+
+    // Menyimpan riwayat halaman yang pernah dibuka
+    private val riwayatHalaman = mutableListOf<String>()
 
     private val warnaAktif = Color.parseColor("#2260FF")
     private val warnaTidakAktif = Color.parseColor("#8291A8")
@@ -92,16 +98,71 @@ class PatientHomeActivity : AppCompatActivity() {
             bukaFragment(ProfileFragment(), "profile")
         }
 
+        // Mengatur tombol Back HP
+        backCallback = object : OnBackPressedCallback(false) {
+            override fun handleOnBackPressed() {
+
+                if (riwayatHalaman.isNotEmpty()) {
+
+                    val halamanSebelumnya =
+                        riwayatHalaman.removeAt(riwayatHalaman.lastIndex)
+
+                    tampilkanHalaman(halamanSebelumnya)
+
+                    backCallback.isEnabled = riwayatHalaman.isNotEmpty()
+                }
+            }
+        }
+
+        onBackPressedDispatcher.addCallback(this, backCallback)
+
         halamanAktif = savedInstanceState?.getString("active_page") ?: "home"
 
         if (savedInstanceState == null) {
             bukaFragment(HomeFragment(), "home")
         } else {
+            val riwayatTersimpan =
+                savedInstanceState.getStringArrayList("navigation_history")
+
+            if (riwayatTersimpan != null) {
+                riwayatHalaman.addAll(riwayatTersimpan)
+            }
+
             aturNavigasiAktif(halamanAktif)
+            backCallback.isEnabled = riwayatHalaman.isNotEmpty()
         }
     }
 
+    // Membuka halaman sekaligus menyimpan riwayatnya
     private fun bukaFragment(fragment: Fragment, halaman: String) {
+
+        if (halaman == halamanAktif) {
+            return
+        }
+
+        riwayatHalaman.add(halamanAktif)
+
+        tampilkanFragment(fragment, halaman)
+
+        backCallback.isEnabled = riwayatHalaman.isNotEmpty()
+    }
+
+    // Menampilkan halaman ketika tombol Back ditekan
+    private fun tampilkanHalaman(halaman: String) {
+
+        val fragment = when (halaman) {
+            "home" -> HomeFragment()
+            "consultation" -> DaftarDokterFragment()
+            "calendar" -> KalenderFragment()
+            "profile" -> ProfileFragment()
+            else -> HomeFragment()
+        }
+
+        tampilkanFragment(fragment, halaman)
+    }
+
+    // Menampilkan fragment tanpa menambah riwayat
+    private fun tampilkanFragment(fragment: Fragment, halaman: String) {
 
         supportFragmentManager.beginTransaction()
             .replace(R.id.fragmentContainer, fragment)
@@ -160,7 +221,14 @@ class PatientHomeActivity : AppCompatActivity() {
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
+
         outState.putString("active_page", halamanAktif)
+
+        outState.putStringArrayList(
+            "navigation_history",
+            ArrayList(riwayatHalaman)
+        )
+
         super.onSaveInstanceState(outState)
     }
 
