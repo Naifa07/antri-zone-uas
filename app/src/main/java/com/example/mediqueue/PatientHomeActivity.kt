@@ -119,7 +119,7 @@ class PatientHomeActivity : AppCompatActivity() {
         halamanAktif = savedInstanceState?.getString("active_page") ?: "home"
 
         if (savedInstanceState == null) {
-            bukaFragment(HomeFragment(), "home")
+            tampilkanFragment(HomeFragment(), "home")
         } else {
             val riwayatTersimpan =
                 savedInstanceState.getStringArrayList("navigation_history")
