@@ -21,17 +21,9 @@
             android:textSize="23sp"
             android:textStyle="bold"
             android:gravity="center"
-            android:layout_marginTop="12dp" />
+            android:layout_marginTop="12dp"
+            android:layout_marginBottom="20dp"/>
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/pilih_dokter_untuk_memulai_konsultasi"
-            android:textColor="#64748B"
-            android:textSize="13sp"
-            android:gravity="center"
-            android:layout_marginTop="6dp"
-            android:layout_marginBottom="20dp" />
 
         <!-- PENCARIAN DOKTER -->
         <com.google.android.material.textfield.TextInputLayout
@@ -73,7 +65,7 @@
             <LinearLayout
                 android:id="@+id/cardMaya"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="6dp"
                 android:orientation="vertical"
@@ -95,6 +87,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/dr_maya_pratiwi_sp_pd"
+                    android:minLines="2"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -105,6 +98,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/penyakit_dalam"
+                    android:minLines="2"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -136,7 +130,7 @@
             <LinearLayout
                 android:id="@+id/cardHendro"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="6dp"
                 android:orientation="vertical"
@@ -158,6 +152,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/dr_hendro_sp_d_v_e"
+                    android:minLines="2"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -168,6 +163,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/kulit_dan_kelamin"
+                    android:minLines="2"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -207,7 +203,7 @@
             <LinearLayout
                 android:id="@+id/cardDani"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="6dp"
                 android:orientation="vertical"
@@ -229,6 +225,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/dr_dani_hartono_sp_og"
+                    android:minLines="2"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -239,6 +236,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/kandungan"
+                    android:minLines="2"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -270,7 +268,7 @@
             <LinearLayout
                 android:id="@+id/cardAulia"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="6dp"
                 android:orientation="vertical"
@@ -292,6 +290,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/dr_aulia_rahman_sp_a"
+                    android:minLines="2"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -302,6 +301,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/kesehatan_anak"
+                    android:minLines="2"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -341,7 +341,7 @@
             <LinearLayout
                 android:id="@+id/cardNina"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="6dp"
                 android:orientation="vertical"
@@ -363,6 +363,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/dr_nina_wijaya_sp_n"
+                    android:minLines="2"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -373,6 +374,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/saraf"
+                    android:minLines="2"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -404,7 +406,7 @@
             <LinearLayout
                 android:id="@+id/cardFikri"
                 android:layout_width="0dp"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:layout_margin="6dp"
                 android:orientation="vertical"
@@ -426,6 +428,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/dr_fikri_maulana_sp_jp"
+                    android:minLines="2"
                     android:textColor="#172B4D"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -436,6 +439,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:text="@string/jantung_dan_pembuluh_darah"
+                    android:minLines="2"
                     android:textColor="#64748B"
                     android:textSize="12sp"
                     android:gravity="center"
@@ -492,16 +496,6 @@
                 android:textSize="13sp" />
 
         </LinearLayout>
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/pilih_dokter_sesuai_kebutuhan_konsultasi"
-            android:textColor="#94A3B8"
-            android:textSize="12sp"
-            android:gravity="center"
-            android:layout_marginTop="18dp"
-            android:layout_marginBottom="12dp" />
 
     </LinearLayout>
 </ScrollView>

@@ -11,6 +11,6 @@
         android:scaleType="centerCrop"
         android:background="@drawable/bg_banner_rounded"
         android:clipToOutline="true"
-        android:contentDescription="@string/banner_klinik_mediqueue" />
+        android:contentDescription="@string/banner_Antri_Zone" />
 
 </FrameLayout>

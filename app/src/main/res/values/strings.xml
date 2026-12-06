@@ -24,7 +24,6 @@
     <string name="daftar">Daftar</string>
     <string name="sudah_punya_akun_masuk">Sudah punya akun? Masuk</string>
     <string name="daftar_dokter">Daftar Dokter</string>
-    <string name="pilih_dokter_untuk_memulai_konsultasi">Pilih dokter untuk memulai konsultasi</string>
     <string name="mp">MP</string>
     <string name="dr_maya_pratiwi_sp_pd">dr. Maya Pratiwi, Sp.PD</string>
     <string name="penyakit_dalam">Penyakit Dalam</string>
@@ -46,7 +45,6 @@
     <string name="dr_fikri_maulana_sp_jp">dr. Fikri Maulana, Sp.JP</string>
     <string name="jantung_dan_pembuluh_darah">Jantung dan Pembuluh Darah</string>
     <string name="t_4_7">★ 4.7</string>
-    <string name="pilih_dokter_sesuai_kebutuhan_konsultasi">Pilih dokter sesuai kebutuhan konsultasimu</string>
     <string name="antri_zone">Antri Zone</string>
     <string name="layanan_reservasi_kesehatan">"Layanan reservasi kesehatan "</string>
     <string name="notifikasi">Notifikasi</string>
@@ -160,7 +158,7 @@
     <string name="ikon_riwayat_reservasi">Ikon riwayat reservasi</string>
     <string name="belum_ada_reservasi">Belum Ada Reservasi</string>
     <string name="reservasi_yang_anda_buat_akan_muncul">Reservasi yang Anda buat akan muncul di sini. Yuk, buat janji konsultasi pertama Anda!</string>
-    <string name="banner_klinik_mediqueue">Banner Klinik MediQueue</string>
+    <string name="banner_Antri_Zone">Banner Antri Zone</string>
     <string name="antrinya_disini">Antrinya disini,</string>
     <string name="sehatnya_disana">sehatnya disana.</string>
     <string name="sehat_dimulai_n_dari_antrian_yang">Sehat dimulai\n dari antrian yang tenang</string>
