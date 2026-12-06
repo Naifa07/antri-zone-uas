@@ -79,12 +79,15 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
         auth = FirebaseAuth.getInstance()
         db = FirebaseFirestore.getInstance()
 
-        // AMBIL DATA NAMA PASIEN
+// AMBIL DATA NAMA PASIEN
         val tvGreeting =
             view.findViewById<TextView>(R.id.tvGreeting)
 
         val tvPatientName =
             view.findViewById<TextView>(R.id.tvPatientName)
+
+        val tvPatientPhoto =
+            view.findViewById<TextView>(R.id.tvPatientPhoto)
 
         val currentUser = auth.currentUser
 
@@ -95,18 +98,28 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
                 .addOnSuccessListener { document ->
                     if (!isAdded) return@addOnSuccessListener
 
-                    val nama = document.getString("name") ?: "Pasien"
+                    val nama = document.getString("name")
+                        ?.takeIf { it.isNotBlank() }
+                        ?: "Pasien"
 
                     tvGreeting.text = "Halo, $nama"
                     tvPatientName.text = "Semoga lekas sehat"
+
+                    // PERBARUI INISIAL FOTO PROFIL
+                    tvPatientPhoto.text = nama.trim()
+                        .firstOrNull()
+                        ?.uppercase()
+                        ?: "N"
                 }
                 .addOnFailureListener {
                     if (!isAdded) return@addOnFailureListener
 
                     tvGreeting.text = "Halo, Pasien!"
                     tvPatientName.text = "Semoga lekas sehat"
+                    tvPatientPhoto.text = "N"
                 }
         }
+
 
         // MUAT FOTO PROFIL
         muatFotoProfilLokal()
