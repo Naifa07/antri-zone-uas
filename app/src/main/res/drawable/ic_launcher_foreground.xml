@@ -1,3 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
@@ -5,12 +6,13 @@
     android:viewportHeight="108">
 
     <group
-        android:scaleX="0.78"
-        android:scaleY="0.78"
         android:pivotX="54"
-        android:pivotY="54">
+        android:pivotY="54"
+        android:scaleX="0.85"
+        android:scaleY="0.85"
+        android:translateY="-2.5">
 
-        <!-- Ripple toska bagian luar -->
+        <!-- Cincin ripple tosca (garis luar) -->
         <path
             android:fillColor="#00000000"
             android:strokeColor="#7FE3CF"
@@ -21,30 +23,24 @@
                 C40.6,90.9 29.7,86.9 29.7,81.9
                 C29.7,76.9 40.6,72.9 54,72.9 Z" />
 
-        <!-- Ripple toska bagian dalam -->
+        <!-- Titik ripple tosca (isi dalam) -->
         <path
             android:fillColor="#7FE3CF"
-            android:pathData="M54,81.9
-                C61.5,81.9 67.5,83.5 67.5,85.5
-                C67.5,87.5 61.5,89.1 54,89.1
-                C46.5,89.1 40.5,87.5 40.5,85.5
-                C40.5,83.5 46.5,81.9 54,81.9 Z" />
+            android:pathData="M54,78.9
+                C61.5,78.9 67.5,80.5 67.5,82.5
+                C67.5,84.5 61.5,86.1 54,86.1
+                C46.5,86.1 40.5,84.5 40.5,82.5
+                C40.5,80.5 46.5,78.9 54,78.9 Z" />
 
         <!-- Pin lokasi putih -->
-
         <path
             android:fillColor="#FFFFFF"
             android:pathData="M54,78
-        C54,78 32,59.4 32,44
-        A22,22 0,0 1,76,44
-        C76,59.4 54,78 54,78 Z" />
-
-
-
-
+                C54,78 32,59.4 32,44
+                A22,22 0 0 1 76,44
+                C76,59.4 54,78 54,78 Z" />
 
         <!-- Garis detak jantung biru -->
-
         <path
             android:fillColor="#00000000"
             android:strokeColor="#2260FF"
@@ -52,17 +48,12 @@
             android:strokeLineCap="round"
             android:strokeLineJoin="round"
             android:pathData="M40,44
-        L47,44
-        L50.5,34.5
-        L55.5,54
-        L59,41
-        L62,44
-        L68,44" />
-
-
-
-
-
+                L47,44
+                L50.5,34.5
+                L55.5,54
+                L59,41
+                L62,44
+                L68,44" />
 
     </group>
 </vector>

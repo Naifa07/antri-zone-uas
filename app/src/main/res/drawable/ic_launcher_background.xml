@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!--
+    Ikon launcher Antri Zone - lapisan latar (108 x 108).
+    Latar harus PENUH satu kotak tanpa sudut membulat. Bentuk ikon
+    (bulat, squircle, dan lainnya) ditentukan oleh launcher HP,
+    jadi sudut yang kita buat sendiri justru menimbulkan celah.
+-->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
@@ -7,15 +13,6 @@
 
     <path
         android:fillColor="#2260FF"
-        android:pathData="M26,0
-            H82
-            Q108,0 108,26
-            V82
-            Q108,108 82,108
-            H26
-            Q0,108 0,82
-            V26
-            Q0,0 26,0
-            Z" />
+        android:pathData="M0,0 H108 V108 H0 Z" />
 
 </vector>
